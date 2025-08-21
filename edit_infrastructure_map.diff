@@ -1,0 +1,9 @@
+onToggleSidebar: () => void;
+  onMapReady?: (map: L.Map) => void;
+}
+=======
+interface InfrastructureMapProps {
+  onToggleSidebar: () => void;
+  onMapReady?: (map: L.Map) => void;
+  selectedWardBoundary?: GeoJSON.Feature; // New prop to receive ward boundary GeoJSON
+}
